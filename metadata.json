@@ -1,0 +1,6 @@
+{
+  "name": "SpeedX",
+  "description": "SpeedX – Ultimate 3D Car Racing Game in your browser with multiple sports cars, game modes, upgrades, and dynamic highway tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
